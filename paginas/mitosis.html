@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mitosis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/mitosis.css" />
+</head>
+<body>
+
+  <!-- ══ ENCABEZADO (igual al del index) ══════════════════ -->
+  <header>
+    <h1 class="site-title">La Biología interactiva: Cómo es la vida de las plantas</h1>
+
+    <div class="header-img">
+      <img src="../imagenes/lhslogo.png" alt="Logo del sitio">
+    </div>
+  </header>
+
+  <!-- ══ NAVEGACIÓN (igual a la del index) ══ -->
+  <nav>
+    <a href="../index.html">Index</a>
+    <a href="mitosis.html" class="activo">Mitosis</a>
+    <a href="metabolismo.html">Metabolismo</a>
+    <a href="fotosintesis.html">Fotosíntesis</a>
+  </nav>
+
+  <!-- ══ CONTENIDO PRINCIPAL ════════════════════════════ -->
+  <main>
+
+    <!-- Sección: Animación interactiva + Introducción -->
+    <section id="video-section" aria-labelledby="video-heading">
+
+      <div class="mitosis-animation" role="region" aria-label="Animación interactiva de las fases de la mitosis">
+        <div class="mitosis-stage">
+          <svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama animado de una célula en distintas fases de la mitosis">
+
+            <!-- INTERFASE -->
+            <g id="phase-interfase" class="phase-group active">
+              <ellipse cx="200" cy="120" rx="170" ry="95" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <circle cx="200" cy="120" r="65" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.5"/>
+              <g stroke="var(--chromo)" stroke-width="2.5" fill="none" stroke-linecap="round">
+                <path d="M170,95 Q185,80 175,105 Q165,130 185,120"/>
+                <path d="M215,90 Q230,75 220,100 Q210,125 232,118"/>
+                <path d="M180,140 Q195,155 175,160 Q160,165 178,150"/>
+                <path d="M225,145 Q240,160 220,165 Q205,168 222,152"/>
+                <path d="M198,105 Q210,118 195,128 Q183,138 202,142"/>
+              </g>
+              <g transform="translate(140,185)">
+                <circle r="3" fill="#3aafa9"/>
+                <circle cx="6" cy="0" r="3" fill="#3aafa9"/>
+                <line x1="-8" y1="-6" x2="8" y2="6" stroke="#3aafa9" stroke-width="1" opacity="0.5"/>
+              </g>
+            </g>
+
+            <!-- PROFASE -->
+            <g id="phase-profase" class="phase-group">
+              <ellipse cx="200" cy="120" rx="170" ry="95" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <circle cx="200" cy="120" r="65" fill="none" stroke="#3aafa9" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.6"/>
+              <g transform="translate(170,95) rotate(25)">
+                <rect x="-9" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-2" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(230,100) rotate(-20)">
+                <rect x="-9" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-2" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(178,148) rotate(60)">
+                <rect x="-9" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-2" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(228,150) rotate(-55)">
+                <rect x="-9" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-13" width="7" height="22" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-2" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(45,120)">
+                <circle r="5" fill="#3aafa9"/>
+                <line x1="0" y1="0" x2="35" y2="-15" stroke="#7ecfc2" stroke-width="1.5"/>
+                <line x1="0" y1="0" x2="35" y2="15" stroke="#7ecfc2" stroke-width="1.5"/>
+                <line x1="0" y1="0" x2="40" y2="0" stroke="#7ecfc2" stroke-width="1.5"/>
+              </g>
+              <g transform="translate(355,120)">
+                <circle r="5" fill="#3aafa9"/>
+                <line x1="0" y1="0" x2="-35" y2="-15" stroke="#7ecfc2" stroke-width="1.5"/>
+                <line x1="0" y1="0" x2="-35" y2="15" stroke="#7ecfc2" stroke-width="1.5"/>
+                <line x1="0" y1="0" x2="-40" y2="0" stroke="#7ecfc2" stroke-width="1.5"/>
+              </g>
+            </g>
+
+            <!-- METAFASE -->
+            <g id="phase-metafase" class="phase-group">
+              <ellipse cx="200" cy="120" rx="170" ry="95" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <g stroke="#7ecfc2" stroke-width="1.2" opacity="0.8">
+                <line x1="40" y1="120" x2="200" y2="48"/>
+                <line x1="40" y1="120" x2="200" y2="83"/>
+                <line x1="40" y1="120" x2="200" y2="157"/>
+                <line x1="40" y1="120" x2="200" y2="192"/>
+                <line x1="360" y1="120" x2="200" y2="48"/>
+                <line x1="360" y1="120" x2="200" y2="83"/>
+                <line x1="360" y1="120" x2="200" y2="157"/>
+                <line x1="360" y1="120" x2="200" y2="192"/>
+              </g>
+              <circle cx="40" cy="120" r="5" fill="#3aafa9"/>
+              <circle cx="360" cy="120" r="5" fill="#3aafa9"/>
+              <line x1="200" y1="25" x2="200" y2="215" stroke="#3aafa9" stroke-width="1" stroke-dasharray="3 3" opacity="0.4"/>
+              <g transform="translate(200,48)">
+                <rect x="-9" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-1" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(200,83)">
+                <rect x="-9" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-1" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(200,157)">
+                <rect x="-9" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-1" r="3" fill="var(--chromo-alt)"/>
+              </g>
+              <g transform="translate(200,192)">
+                <rect x="-9" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <rect x="2" y="-11" width="7" height="20" rx="3.5" fill="var(--chromo)"/>
+                <circle cx="0" cy="-1" r="3" fill="var(--chromo-alt)"/>
+              </g>
+            </g>
+
+            <!-- ANAFASE -->
+            <g id="phase-anafase" class="phase-group">
+              <ellipse cx="200" cy="120" rx="180" ry="92" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <g stroke="#7ecfc2" stroke-width="1.2" opacity="0.8">
+                <line x1="35" y1="120" x2="95" y2="55"/>
+                <line x1="35" y1="120" x2="95" y2="90"/>
+                <line x1="35" y1="120" x2="95" y2="150"/>
+                <line x1="35" y1="120" x2="95" y2="185"/>
+                <line x1="365" y1="120" x2="305" y2="55"/>
+                <line x1="365" y1="120" x2="305" y2="90"/>
+                <line x1="365" y1="120" x2="305" y2="150"/>
+                <line x1="365" y1="120" x2="305" y2="185"/>
+              </g>
+              <circle cx="35" cy="120" r="5" fill="#3aafa9"/>
+              <circle cx="365" cy="120" r="5" fill="#3aafa9"/>
+              <g fill="var(--chromo)">
+                <rect x="91" y="45" width="8" height="20" rx="3.5"/>
+                <rect x="91" y="80" width="8" height="20" rx="3.5"/>
+                <rect x="91" y="140" width="8" height="20" rx="3.5"/>
+                <rect x="91" y="175" width="8" height="20" rx="3.5"/>
+                <rect x="301" y="45" width="8" height="20" rx="3.5"/>
+                <rect x="301" y="80" width="8" height="20" rx="3.5"/>
+                <rect x="301" y="140" width="8" height="20" rx="3.5"/>
+                <rect x="301" y="175" width="8" height="20" rx="3.5"/>
+              </g>
+            </g>
+
+            <!-- TELOFASE -->
+            <g id="phase-telofase" class="phase-group">
+              <path d="M 25,120 C 25,55 95,28 160,28 C 175,28 185,45 190,60 C 195,80 195,160 190,180 C 185,195 175,212 160,212 C 95,212 25,185 25,120 Z" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <path d="M 375,120 C 375,55 305,28 240,28 C 225,28 215,45 210,60 C 205,80 205,160 210,180 C 215,195 225,212 240,212 C 305,212 375,185 375,120 Z" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <circle cx="105" cy="120" r="48" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.5" stroke-dasharray="6 5"/>
+              <circle cx="295" cy="120" r="48" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.5" stroke-dasharray="6 5"/>
+              <g stroke="var(--chromo)" stroke-width="2.5" fill="none" stroke-linecap="round">
+                <path d="M85,100 Q100,90 90,112 Q80,132 100,125"/>
+                <path d="M120,95 Q132,108 118,118 Q105,128 122,135"/>
+                <path d="M95,140 Q108,150 92,155"/>
+                <path d="M275,100 Q290,90 280,112 Q270,132 290,125"/>
+                <path d="M310,95 Q322,108 308,118 Q295,128 312,135"/>
+                <path d="M285,140 Q298,150 282,155"/>
+              </g>
+            </g>
+
+            <!-- CITOCINESIS -->
+            <g id="phase-citocinesis" class="phase-group">
+              <ellipse cx="95" cy="120" rx="90" ry="92" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <ellipse cx="305" cy="120" rx="90" ry="92" fill="#ffffff" fill-opacity="0.55" stroke="#3aafa9" stroke-width="2.5"/>
+              <circle cx="95" cy="120" r="46" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.5"/>
+              <circle cx="305" cy="120" r="46" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.5"/>
+              <g stroke="var(--chromo)" stroke-width="2.5" fill="none" stroke-linecap="round">
+                <path d="M75,100 Q90,90 80,112 Q70,132 90,125"/>
+                <path d="M110,95 Q122,108 108,118 Q95,128 112,135"/>
+                <path d="M85,140 Q98,150 82,155"/>
+                <path d="M285,100 Q300,90 290,112 Q280,132 300,125"/>
+                <path d="M320,95 Q332,108 318,118 Q305,128 322,135"/>
+                <path d="M295,140 Q308,150 292,155"/>
+              </g>
+              <line x1="185" y1="120" x2="215" y2="120" stroke="#3aafa9" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5"/>
+            </g>
+
+          </svg>
+        </div>
+
+        <div class="mitosis-controls">
+          <button id="play-toggle" class="play-toggle" aria-label="Pausar animación" title="Pausar / reproducir">⏸</button>
+          <div class="phase-buttons">
+            <button class="phase-btn active" data-phase="interfase">Interfase</button>
+            <button class="phase-btn" data-phase="profase">Profase</button>
+            <button class="phase-btn" data-phase="metafase">Metafase</button>
+            <button class="phase-btn" data-phase="anafase">Anafase</button>
+            <button class="phase-btn" data-phase="telofase">Telofase</button>
+            <button class="phase-btn" data-phase="citocinesis">Citocinesis</button>
+          </div>
+        </div>
+
+        <div class="mitosis-info">
+          <h3 id="phase-title">Interfase</h3>
+          <p id="phase-desc">La célula crece, duplica su ADN y se prepara para dividirse. Los cromosomas todavía están relajados, en forma de cromatina, dentro del núcleo.</p>
+        </div>
+      </div>
+
+      <div class="video-intro">
+        <h2 id="video-heading">Sobre esta animación</h2>
+        <p>
+          Esta animación interactiva recorre el ciclo de división celular paso a paso.
+          Usa los botones para pausar, reanudar o saltar directamente a cada fase:
+          interfase, profase, metafase, anafase, telofase y citocinesis. Al cambiar de
+          fase, la descripción se actualiza para explicar qué ocurre con los cromosomas,
+          el huso mitótico y la célula en cada momento.
+        </p>
+      </div>
+    </section>
+
+    <!-- Banner de Tema -->
+    <section id="tema-banner" aria-label="Tema principal">
+      <h2>Tema: Fases de la Mitosis</h2>
+    </section>
+
+    <!-- Galería de imágenes con descripciones -->
+    <section id="galeria" aria-label="Galería de fases">
+
+      <article class="card">
+        <div class="card-img" role="img" aria-label="Imagen 1 – Profase">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="6" y="6" width="88" height="88" rx="12" fill="#f7fdfb"/>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="#3aafa9" stroke-width="2" stroke-dasharray="3 2"/>
+            <g transform="translate(34,28) rotate(25)">
+              <rect x="-4" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <rect x="2" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="2.2" fill="#40916c"/>
+            </g>
+            <g transform="translate(66,34) rotate(-20)">
+              <rect x="-4" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <rect x="2" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="2.2" fill="#40916c"/>
+            </g>
+            <g transform="translate(40,68) rotate(60)">
+              <rect x="-4" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <rect x="2" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="2.2" fill="#40916c"/>
+            </g>
+            <g transform="translate(60,70) rotate(-55)">
+              <rect x="-4" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <rect x="2" y="-10" width="4" height="18" rx="2" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="2.2" fill="#40916c"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-text">
+          <strong>Profase:</strong> La cromatina se condensa en cromosomas visibles y
+          desaparece la envoltura nuclear.
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img" role="img" aria-label="Imagen 2 – Metafase">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="6" y="6" width="88" height="88" rx="12" fill="#f7fdfb"/>
+            <line x1="20" y1="50" x2="80" y2="50" stroke="#74c69d" stroke-width="1.2" opacity="0.8"/>
+            <line x1="20" y1="50" x2="50" y2="26" stroke="#74c69d" stroke-width="1" opacity="0.7"/>
+            <line x1="20" y1="50" x2="50" y2="74" stroke="#74c69d" stroke-width="1" opacity="0.7"/>
+            <line x1="80" y1="50" x2="50" y2="26" stroke="#74c69d" stroke-width="1" opacity="0.7"/>
+            <line x1="80" y1="50" x2="50" y2="74" stroke="#74c69d" stroke-width="1" opacity="0.7"/>
+            <circle cx="20" cy="50" r="2.2" fill="#3aafa9"/>
+            <circle cx="80" cy="50" r="2.2" fill="#3aafa9"/>
+            <g transform="translate(50,26)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(50,50)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(50,74)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-text">
+          <strong>Metafase:</strong> Los cromosomas se alinean en el ecuador de la célula
+          formando la placa metafásica.
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img" role="img" aria-label="Imagen 3 – Anafase">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="6" y="6" width="88" height="88" rx="12" fill="#f7fdfb"/>
+            <circle cx="20" cy="50" r="2.2" fill="#3aafa9"/>
+            <circle cx="80" cy="50" r="2.2" fill="#3aafa9"/>
+            <g stroke="#74c69d" stroke-width="1" opacity="0.8">
+              <line x1="20" y1="50" x2="35" y2="30"/>
+              <line x1="20" y1="50" x2="35" y2="50"/>
+              <line x1="20" y1="50" x2="35" y2="70"/>
+              <line x1="80" y1="50" x2="65" y2="30"/>
+              <line x1="80" y1="50" x2="65" y2="50"/>
+              <line x1="80" y1="50" x2="65" y2="70"/>
+            </g>
+            <g transform="translate(35,30)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(35,50)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(35,70)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(65,30)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(65,50)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+            <g transform="translate(65,70)">
+              <rect x="-3" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <rect x="0" y="-8" width="3" height="16" rx="1.5" fill="#2d6a4f"/>
+              <circle cx="-1" cy="-1" r="1.8" fill="#40916c"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-text">
+          <strong>Anafase:</strong> Las cromátidas hermanas se separan y migran hacia
+          polos opuestos de la célula.
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img" role="img" aria-label="Imagen 4 – Telofase">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="6" y="6" width="88" height="88" rx="12" fill="#f7fdfb"/>
+            <path d="M 22,50 C 22,33 35,24 46,24 C 50,24 53,30 54,35 C 56,42 56,58 54,65 C 53,70 50,76 46,76 C 35,76 22,67 22,50 Z" fill="#ffffff" fill-opacity="0.8" stroke="#3aafa9" stroke-width="1.5"/>
+            <path d="M 78,50 C 78,33 65,24 54,24 C 50,24 47,30 46,35 C 44,42 44,58 46,65 C 47,70 50,76 54,76 C 65,76 78,67 78,50 Z" fill="#ffffff" fill-opacity="0.8" stroke="#3aafa9" stroke-width="1.5"/>
+            <circle cx="35" cy="50" r="12" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+            <circle cx="65" cy="50" r="12" fill="#eafaf7" stroke="#3aafa9" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+            <g stroke="#2d6a4f" stroke-width="1.4" fill="none" stroke-linecap="round">
+              <path d="M30,44 Q34,40 33,46 Q32,52 36,51"/>
+              <path d="M36,56 Q40,60 39,54 Q38,48 42,50"/>
+              <path d="M60,44 Q64,40 63,46 Q62,52 66,51"/>
+              <path d="M66,56 Q70,60 69,54 Q68,48 72,50"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-text">
+          <strong>Telofase:</strong> Se forman dos núcleos hijos y comienza la
+          citocinesis para dividir el citoplasma.
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Sección: Resumen + Formulario -->
+    <section id="resumen" aria-labelledby="resumen-heading">
+      <h3 id="resumen-heading">Resumen</h3>
+      <p>
+        La mitosis garantiza que cada célula hija reciba una copia exacta del material
+        genético de la célula madre, siendo fundamental para el crecimiento, la
+        reparación y la reproducción asexual de los organismos.
+      </p>
+
+      <!-- Formulario simple -->
+      <form class="resumen-form" action="#" method="post" aria-label="Formulario de comentarios">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        </div>
+        <div class="field">
+          <label for="comentario">Comentario</label>
+          <textarea id="comentario" name="comentario" rows="3"
+                    placeholder="¿Qué aprendiste hoy?"></textarea>
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      var phases = [
+        { id: 'interfase',   name: 'Interfase',   desc: 'La célula crece, duplica su ADN y se prepara para dividirse. Los cromosomas todavía están relajados, en forma de cromatina, dentro del núcleo.' },
+        { id: 'profase',     name: 'Profase',     desc: 'Los cromosomas se condensan y se hacen visibles. La envoltura nuclear comienza a desintegrarse y empiezan a formarse las fibras del huso mitótico desde los polos de la célula.' },
+        { id: 'metafase',    name: 'Metafase',    desc: 'Los cromosomas, ya duplicados, se alinean en el centro de la célula formando la placa metafásica. Las fibras del huso se conectan a cada cromosoma por su centrómero.' },
+        { id: 'anafase',     name: 'Anafase',     desc: 'Las fibras del huso se acortan y separan las cromátidas hermanas de cada cromosoma, llevando un juego completo de cromosomas hacia cada polo de la célula.' },
+        { id: 'telofase',    name: 'Telofase',    desc: 'Se forman dos nuevas envolturas nucleares alrededor de cada grupo de cromosomas, que comienzan a descondensarse. La célula se alarga y se estrecha por el centro.' },
+        { id: 'citocinesis', name: 'Citocinesis', desc: 'El citoplasma termina de dividirse y se forman dos células hijas independientes, cada una con un núcleo completo y una copia idéntica del material genético.' }
+      ];
+
+      var current = 0;
+      var playing = true;
+      var timer = null;
+
+      var groups = {};
+      phases.forEach(function (p) { groups[p.id] = document.getElementById('phase-' + p.id); });
+
+      var titleEl = document.getElementById('phase-title');
+      var descEl = document.getElementById('phase-desc');
+      var buttons = document.querySelectorAll('.phase-btn');
+      var playBtn = document.getElementById('play-toggle');
+
+      function render() {
+        phases.forEach(function (p, i) {
+          if (groups[p.id]) groups[p.id].classList.toggle('active', i === current);
+        });
+        titleEl.textContent = phases[current].name;
+        descEl.textContent = phases[current].desc;
+        buttons.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-phase') === phases[current].id);
+        });
+      }
+
+      function next() {
+        current = (current + 1) % phases.length;
+        render();
+      }
+
+      function startTimer() {
+        timer = setInterval(next, 3200);
+      }
+
+      function stopTimer() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var idx = phases.findIndex(function (p) { return p.id === b.getAttribute('data-phase'); });
+          if (idx >= 0) current = idx;
+          render();
+          if (playing) { stopTimer(); startTimer(); }
+        });
+      });
+
+      playBtn.addEventListener('click', function () {
+        playing = !playing;
+        playBtn.textContent = playing ? '⏸' : '▶';
+        playBtn.setAttribute('aria-label', playing ? 'Pausar animación' : 'Reproducir animación');
+        if (playing) startTimer(); else stopTimer();
+      });
+
+      render();
+      startTimer();
+    })();
+  </script>
+
+</body>
+</html>

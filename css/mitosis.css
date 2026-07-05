@@ -1,0 +1,365 @@
+﻿:root {
+  --verde-1: #1b4332;
+  --verde-2: #2d6a4f;
+  --verde-3: #40916c;
+  --verde-4: #74c69d;
+  --verde-6: #d8f3dc;
+  --blanco: #ffffff;
+  --texto-oscuro: var(--verde-1);
+  --texto-medio: var(--verde-2);
+  --borde: var(--verde-4);
+  --fondo-suave: var(--verde-6);
+  --chromo: var(--verde-2);
+  --chromo-alt: var(--verde-3);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--fondo-suave);
+  color: var(--texto-oscuro);
+}
+
+header {
+  background: var(--blanco);
+  border-bottom: 3px solid var(--verde-3);
+  padding: 1.2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 2px 12px rgba(27,67,50,.1);
+}
+
+.site-title {
+  font-family: 'Lora', serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  color: var(--verde-1);
+  letter-spacing: -.01em;
+}
+
+.header-img {
+  width: 110px;
+  height: 90px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.header-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+nav {
+  background: var(--blanco);
+  border-bottom: 2px solid var(--verde-4);
+  padding: 0 2.5rem;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+}
+
+nav a {
+  font-family: 'Nunito', sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--verde-2);
+  text-decoration: none;
+  padding: .75rem 1.1rem;
+  border: 1px solid var(--verde-4);
+  border-bottom: none;
+  margin-right: 4px;
+  margin-top: 6px;
+  border-radius: 4px 4px 0 0;
+  background: var(--verde-6);
+  white-space: nowrap;
+  transition: background .2s, color .2s, border-color .2s;
+}
+
+nav a:hover {
+  background: var(--verde-4);
+  color: var(--blanco);
+}
+
+nav a.activo {
+  background: var(--verde-3);
+  color: var(--blanco);
+  border-color: var(--verde-3);
+}
+
+main {
+  max-width: 860px;
+  margin: 28px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#video-section {
+  background: var(--blanco);
+  border: 1px solid var(--verde-4);
+  border-radius: 8px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.mitosis-animation {
+  background: var(--blanco);
+  border: 1px solid var(--verde-4);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mitosis-stage {
+  background: var(--verde-6);
+  aspect-ratio: 16/10;
+}
+
+.mitosis-stage svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.phase-group {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.phase-group.active {
+  opacity: 1;
+}
+
+.mitosis-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--verde-6);
+  border-top: 1px solid var(--verde-4);
+  flex-wrap: wrap;
+}
+
+.play-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: var(--verde-3);
+  color: var(--blanco);
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.play-toggle:hover { background: var(--verde-2); }
+
+.phase-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.phase-btn {
+  padding: 5px 12px;
+  border: 1px solid var(--verde-3);
+  border-radius: 20px;
+  background: var(--blanco);
+  color: var(--texto-medio);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.phase-btn.active, .phase-btn:hover {
+  background: var(--verde-3);
+  color: var(--blanco);
+}
+
+.mitosis-info {
+  padding: 12px 14px;
+  border-top: 1px solid var(--verde-4);
+}
+
+.mitosis-info h3 {
+  font-family: 'Lora', serif;
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+  color: var(--texto-oscuro);
+}
+
+.mitosis-info p {
+  font-size: 0.88rem;
+  color: var(--texto-medio);
+  line-height: 1.55;
+}
+
+.video-intro h2 {
+  font-family: 'Lora', serif;
+  font-size: 1.15rem;
+  color: var(--texto-oscuro);
+  margin-bottom: 10px;
+}
+
+.video-intro p {
+  font-size: 0.93rem;
+  color: var(--texto-medio);
+  line-height: 1.6;
+}
+
+#tema-banner {
+  background: var(--verde-6);
+  border: 1px solid var(--verde-4);
+  border-radius: 6px;
+  padding: 14px 20px;
+  text-align: center;
+}
+
+#tema-banner h2 {
+  font-family: 'Lora', serif;
+  font-size: 1.5rem;
+  color: var(--verde-1);
+}
+
+#galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-img {
+  background: var(--blanco);
+  border: 1px solid var(--verde-4);
+  border-radius: 6px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  overflow: hidden;
+}
+
+.card-img svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card-text {
+  background: linear-gradient(135deg, var(--verde-2) 0%, var(--verde-1) 100%);
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 0.83rem;
+  color: var(--blanco);
+  line-height: 1.5;
+  min-height: 110px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.16);
+}
+
+#resumen {
+  background: linear-gradient(135deg, #3e7a5b 0%, #214b38 100%);
+  border: 1px solid var(--verde-3);
+  border-radius: 6px;
+  padding: 18px 22px;
+  box-shadow: 0 2px 10px rgba(27, 67, 50, 0.14);
+}
+
+#resumen h3 {
+  font-family: 'Lora', serif;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: var(--blanco);
+}
+
+#resumen p {
+  font-size: 0.9rem;
+  color: #eaf7f0;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+form.resumen-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+form.resumen-form label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f4fbf7;
+}
+
+form.resumen-form input[type="text"],
+form.resumen-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid rgba(255,255,255,0.5);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  background: rgba(255,255,255,0.95);
+  color: var(--verde-1);
+  resize: vertical;
+}
+
+form.resumen-form .field {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+form.resumen-form button[type="submit"] {
+  padding: 9px 22px;
+  background: var(--verde-3);
+  color: var(--blanco);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  align-self: flex-end;
+}
+
+form.resumen-form button[type="submit"]:hover {
+  background: var(--verde-2);
+}
+
+@media (max-width: 640px) {
+  #video-section { grid-template-columns: 1fr; }
+  #galeria { grid-template-columns: repeat(2, 1fr); }
+  nav a { font-size: .68rem; padding: .65rem .75rem; }
+}

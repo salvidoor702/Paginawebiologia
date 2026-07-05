@@ -1,0 +1,230 @@
+﻿body {
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+  background-color: #f0fdf4;
+  color: #1b4332;
+  line-height: 1.6;
+}
+
+/* ══ HEADER (igual al del index) ══ */
+header {
+  background: #ffffff;
+  border-bottom: 3px solid #40916c;
+  padding: 1.2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 2px 12px rgba(27,67,50,.1);
+}
+
+.site-title {
+  font-family: 'Lora', serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  color: #1b4332;
+  letter-spacing: -.01em;
+}
+
+.header-img {
+  width: 110px;
+  height: 90px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.header-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ══ NAV (igual al del index) ══ */
+nav {
+  background: #ffffff;
+  border-bottom: 2px solid #74c69d;
+  padding: 0 2.5rem;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+}
+
+nav a {
+  font-family: 'Nunito', sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: #2d6a4f;
+  text-decoration: none;
+  padding: .75rem 1.1rem;
+  border: 1px solid #74c69d;
+  border-bottom: none;
+  margin-right: 4px;
+  margin-top: 6px;
+  border-radius: 4px 4px 0 0;
+  background: #d8f3dc;
+  white-space: nowrap;
+  transition: background .2s, color .2s, border-color .2s;
+}
+
+nav a:hover {
+  background: #74c69d;
+  color: #ffffff;
+}
+
+nav a.activo {
+  background: #40916c;
+  color: #ffffff;
+  border-color: #40916c;
+}
+
+h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: #2d6a4f;
+  text-transform: uppercase;
+}
+
+.video-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.video-thumbnail {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video-thumbnail:hover {
+  transform: scale(1.03);
+}
+
+.summary,
+.topic-summary {
+  background-color: #d8f3dc;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 12px;
+  font-size: 1.1em;
+}
+
+.info-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  gap: 40px;
+}
+
+.info-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 45%;
+}
+
+.info-box {
+  background-color: #95d5b2;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.info-box:hover {
+  transform: translateY(-5px);
+}
+
+.animation-box {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.sun,
+.plant,
+.oxygen {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 20px;
+  position: relative;
+  animation: pulse 2s infinite;
+}
+
+.sun {
+  background: radial-gradient(circle, #ffdd00, #ffaa00);
+}
+
+.plant {
+  background: radial-gradient(circle, #2d6a4f, #1b4332);
+}
+
+.oxygen {
+  background: radial-gradient(circle, #a8dadc, #457b9d);
+}
+
+.arrow {
+  width: 60px;
+  height: 20px;
+  background-color: #40916c;
+  margin: 10px;
+  border-radius: 10px;
+  animation: moveArrow 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes moveArrow {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(20px); }
+  100% { transform: translateX(0); }
+}
+
+.links {
+  text-align: center;
+  margin: 30px;
+}
+
+.links button {
+  background-color: #2d6a4f;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.links button:hover {
+  background-color: #1b4332;
+  transform: scale(1.05);
+}
+
+/* ══ RESPONSIVE ══ */
+@media (max-width: 700px) {
+  nav a {
+    font-size: .68rem;
+    padding: .65rem .75rem;
+  }
+}
